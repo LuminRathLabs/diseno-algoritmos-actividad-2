@@ -1,0 +1,2 @@
+matplotlib==3.10.8
+psutil==7.0.0
